@@ -2,7 +2,7 @@
 
 ## Database Schema Design
 
-![](https://i.imgur.com/XbZumgd.png)
+
 
 ## API Documentation
 
